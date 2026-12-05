@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the version of the Oleruva OS dataset used in your work."
+type: dataset
+title: "Oleruva OS: Experimental data for a task-centric operating system with agent–kernel coordination"
+authors:
+  - family-names: 王
+    given-names: 桐桐
+  - family-names: 任
+    given-names: 天卓
+  - family-names: 刘
+    given-names: 辉翔
+version: "1.0.0"
+repository-code: "https://github.com/rtzrtzrzzt/oleruva-os-jss-data"
+license-url: "https://github.com/rtzrtzrzzt/oleruva-os-jss-data/blob/v1.0.0/RIGHTS.md"

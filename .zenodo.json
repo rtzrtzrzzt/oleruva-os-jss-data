@@ -1,0 +1,14 @@
+{
+  "title": "Oleruva OS: Experimental data for a task-centric operating system with agent–kernel coordination",
+  "description": "Versioned research data for the Oleruva OS study. The deposit contains trial-level measurements from 1,150 formal trials, separately reported follow-ups, frozen held-out tasks, selected revocation and durable-write event records, and offline verification scripts. Public download is available. All rights reserved in the authors' original data, documentation and scripts. The authors grant no additional license for reuse. Third-party materials retain the terms in benchmark/NOTICE-littlefs.md.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "other-closed",
+  "version": "1.0.0",
+  "creators": [
+    {"name": "王, 桐桐"},
+    {"name": "任, 天卓"},
+    {"name": "刘, 辉翔"}
+  ],
+  "keywords": ["operating systems", "desktop agents", "access revocation", "human–agent interaction", "experimental data"]
+}
