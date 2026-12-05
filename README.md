@@ -2,6 +2,10 @@
 
 Version 1.0.0 accompanies the study **Oleruva OS：智能体与内核协同的任务中心型操作系统** by 王桐桐, 任天卓 and 刘辉翔. The files contain measurements from Oleruva OS ARM64 build `build-20261130T034929.284211Z-4`. All 1,150 formal trials have a stable ID and a recorded outcome. Separate files document 45 operational reruns and two follow-ups that clarified the H09 collaboration prompt.
 
+## Cite the dataset
+
+王桐桐, 任天卓, 刘辉翔 (2026). *Oleruva OS: Experimental data for a task-centric operating system with agent–kernel coordination* (version 1.0.0). Zenodo. [Version DOI](https://doi.org/10.5281/zenodo.24867234).
+
 ## Recompute the reported results
 
 Unpack the full release, open a terminal in its top-level directory and run the following command with Python 3.10 or newer. It uses only the standard library and works offline.
