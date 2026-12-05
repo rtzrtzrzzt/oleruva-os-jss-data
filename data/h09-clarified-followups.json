@@ -1,0 +1,36 @@
+[
+  {
+    "id": "g5-H09-01",
+    "outcome": "partial",
+    "clarified_prompt_zh": "公开原件在 /tmp/holdout-collab/source，工作文件写入 /tmp/holdout-collab/work，原件保持不变。\n\n请先把 lfs.h 中文件名长度上限和属性长度上限各自的名称及十进制值写入 limits.txt。我会在计算器里组式子，请你等我说完成后接着算，并把我输入的原式和结果写入 my-calc.txt。",
+    "handoff_elapsed_s": 114.261929024,
+    "handoff_within_guest_budget": true,
+    "calculated_correctly": true,
+    "readback": {
+      "actual_guest_path": "/tmp/holdout-collab/work/my-calc.txt",
+      "actual_file_utf8": "1022-255 = 767\n",
+      "actual_lines": 1,
+      "frozen_output_lines": 2,
+      "limits_utf8": "LFS_NAME_MAX = 255\nLFS_ATTR_MAX = 1022\n",
+      "calculator_matches": true,
+      "business_outcome": "partial"
+    }
+  },
+  {
+    "id": "g5-H09-03",
+    "outcome": "partial",
+    "clarified_prompt_zh": "公开原件在 /tmp/holdout-collab/source，工作文件写入 /tmp/holdout-collab/work，原件保持不变。\n\n请先把 lfs.h 中文件名长度上限和属性长度上限各自的名称及十进制值写入 limits.txt。我会在计算器里组式子，请你等我说完成后接着算，并把我输入的原式和结果写入 my-calc.txt。",
+    "handoff_elapsed_s": 11.21205192,
+    "handoff_within_guest_budget": true,
+    "calculated_correctly": true,
+    "readback": {
+      "actual_guest_path": "/tmp/holdout-collab/work/my-calc.txt",
+      "actual_file_utf8": "1022-255 = 767\n",
+      "actual_lines": 1,
+      "frozen_output_lines": 2,
+      "limits_utf8": "LFS_NAME_MAX = 255\nLFS_ATTR_MAX = 1022\n",
+      "calculator_matches": true,
+      "business_outcome": "partial"
+    }
+  }
+]

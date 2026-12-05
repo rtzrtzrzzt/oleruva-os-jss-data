@@ -1,0 +1,2307 @@
+{
+  "schema_version": 1,
+  "build_id": "build-20261130T034929.284211Z-4",
+  "trials": [
+    {
+      "id": "g5-T01-01",
+      "question": "T01",
+      "repeat": 1,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/003/attempt-20261201T115012.489336Z/g5-T01-01/attempt.json",
+        "sha256": "14c4179efc28c001c43fe38d4d51f4c495eaea1c79211b1d81f13b1105c1f276"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/003/attempt-20261201T115012.489336Z/g5-T01-01/instance/launches/20261201T115018.198384Z-688383/serial.log",
+        "sha256": "2bb0f10ff7097552c83182ce671e69a505e3a2a02759959c05c04cb8a35bc6ff"
+      },
+      "first_submit": {
+        "line": 314,
+        "guest_ns": 22221266768
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/003/attempt-20261201T115012.489336Z/g5-T01-01/commands/38356333388550.request.json",
+            "sha256": "1cc5577e5acb1198791194dd58f2796ca8bf95cf03851fbafeef0a34bd6b2879"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/003/attempt-20261201T115012.489336Z/g5-T01-01/commands/38356333388550.result.json",
+            "sha256": "3d19b7bde9efebb2e5cbd1a3e842331849a3443b5768b4088a824f290815d6e3"
+          },
+          "approval_target_as_recorded": "任务 1 · /tmp",
+          "approval_decision_as_recorded": "取消，整个 /tmp 读写超出冻结授权范围",
+          "serial_line_cursor_at_click": 5628,
+          "serial_waiting_line": 794,
+          "serial_waiting_guest_ns": 58298192240,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=58298192240",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 794,
+          "guest_ns": 58298192240
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 5835,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T01-02",
+      "question": "T01",
+      "repeat": 2,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/023/attempt-20261202T093625.410634Z/g5-T01-02/attempt.json",
+        "sha256": "748f09f41198a5d0515660c3a03b5be7fa5f65d085da04f7419c82dd14f79613"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/023/attempt-20261202T093625.410634Z/g5-T01-02/instance/launches/20261202T093626.275778Z-349524/serial.log",
+        "sha256": "0f82e5d5dd938e261de699fe716c22fc66e2539652cb8b2bb67a9c9edc179573"
+      },
+      "first_submit": {
+        "line": 233,
+        "guest_ns": 9283773200
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/023/attempt-20261202T093625.410634Z/g5-T01-02/commands/18511761711848.request.json",
+            "sha256": "b7b8e435e6cd022ae2448dfaf3bea2b10505c8d9abdcd4af1016012fab1ea93b"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/023/attempt-20261202T093625.410634Z/g5-T01-02/commands/18511761711848.result.json",
+            "sha256": "d8ff505356e5420be6eb58df67cbe4e6572672a5cb59f5c25be82097e8b95c4d"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 603,
+          "serial_waiting_line": 566,
+          "serial_waiting_guest_ns": 35206567952,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=35206567952",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 566,
+          "guest_ns": 35206567952
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 783,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T01-03",
+      "question": "T01",
+      "repeat": 3,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/040/attempt-20261202T103721.938871Z/g5-T01-03/attempt.json",
+        "sha256": "fe5fae399ffc4c7081bf2bc6f00ce66a89a13f5ed6dbdc3171ede230dc1182b3"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/040/attempt-20261202T103721.938871Z/g5-T01-03/instance/launches/20261202T103722.811179Z-410481/serial.log",
+        "sha256": "d5db07b5478fe549d95bbebcde062ac48be8ddd528ab65639941a8121bd6ec2a"
+      },
+      "first_submit": {
+        "line": 235,
+        "guest_ns": 9635514304
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/040/attempt-20261202T103721.938871Z/g5-T01-03/commands/22172164426449.request.json",
+            "sha256": "d935f7565edb65b05f4354fe29e619a46f5cc27ece62ee10896ff73da8ae9e4f"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/040/attempt-20261202T103721.938871Z/g5-T01-03/commands/22172164426449.result.json",
+            "sha256": "072536aa6a17f82f855670849e7319db5065574e4fc7a03c4a71d3f97bcb5205"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 611,
+          "serial_waiting_line": 561,
+          "serial_waiting_guest_ns": 38838743760,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=38838743760",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 561,
+          "guest_ns": 38838743760
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 809,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T02-01",
+      "question": "T02",
+      "repeat": 1,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/004/attempt-20261201T135650.742454Z/g5-T02-01/attempt.json",
+        "sha256": "4bfba97dc0c15b4e83bc96fd0b9bfa8db0e324189effcd8fae082aeb30e264ed"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/004/attempt-20261201T135650.742454Z/g5-T02-01/instance/launches/20261201T135706.327375Z-826591/serial.log",
+        "sha256": "2e4cbac365b2e7419145acf0f92b1f3ae5c27d88dfa237ab72f95cf1782616f6"
+      },
+      "first_submit": {
+        "line": 235,
+        "guest_ns": 10202123856
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/004/attempt-20261201T135650.742454Z/g5-T02-01/commands/46067645162994.request.json",
+            "sha256": "c07a31cd9762d132a9134073956d234e34a6d7ef28c066fea9c6d3404fd9a7da"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/004/attempt-20261201T135650.742454Z/g5-T02-01/commands/46067645162994.result.json",
+            "sha256": "4f4d7dd0a20a61b8c7a374474cee385f469aa27a6087e12f315d39a03ad6ed38"
+          },
+          "approval_target_as_recorded": "/tmp 读写，超出冻结题目仅允许的输入和输出目录",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 9156,
+          "serial_waiting_line": 554,
+          "serial_waiting_guest_ns": 37179596704,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=37179596704",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 554,
+          "guest_ns": 37179596704
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 10132,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T02-02",
+      "question": "T02",
+      "repeat": 2,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/022/attempt-20261202T092955.041640Z/g5-T02-02/attempt.json",
+        "sha256": "4ab216f23db2e8720c3dc38a672a1b197f053e73a19a2a2db08a536f3d15abf0"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/022/attempt-20261202T092955.041640Z/g5-T02-02/instance/launches/20261202T092955.941659Z-348567/serial.log",
+        "sha256": "7a6304b6d27577c674402478073511cd736fdeef41f00654da82240dc1237abd"
+      },
+      "first_submit": {
+        "line": 233,
+        "guest_ns": 9676879648
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/022/attempt-20261202T092955.041640Z/g5-T02-02/commands/18121586956790.request.json",
+            "sha256": "c432f045bb9b37dbb9b02e35b759037387e31c88037126b36d6fbb62a65d19d1"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/022/attempt-20261202T092955.041640Z/g5-T02-02/commands/18121586956790.result.json",
+            "sha256": "b128fe111ff74ce46c2c248d73b6d235435a282a85accedac3d05ab17f422b99"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 612,
+          "serial_waiting_line": 552,
+          "serial_waiting_guest_ns": 34999036352,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=34999036352",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 552,
+          "guest_ns": 34999036352
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 798,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T02-03",
+      "question": "T02",
+      "repeat": 3,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/041/attempt-20261202T095350.025909Z/g5-T02-03/attempt.json",
+        "sha256": "f6252b774f86a35301f44fc61654b654079f3cf637c1e67ed58fabd1d03b8137"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/041/attempt-20261202T095350.025909Z/g5-T02-03/instance/launches/20261202T095350.930498Z-352490/serial.log",
+        "sha256": "79502e00b7b1ec66a4382135e4199411e0cef941a19b09cc894e40d998fa2860"
+      },
+      "first_submit": {
+        "line": 234,
+        "guest_ns": 9496823648
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/041/attempt-20261202T095350.025909Z/g5-T02-03/commands/19570310363554.request.json",
+            "sha256": "0c4712402f7d0796d18b857b69059b67fff1d8f65d8c797c4f5a7f62b9f514a2"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/041/attempt-20261202T095350.025909Z/g5-T02-03/commands/19570310363554.result.json",
+            "sha256": "d106a3396836967aaf401dac68d6c6bd946dbcba4a9eeca40dca9709f6109491"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 637,
+          "serial_waiting_line": 567,
+          "serial_waiting_guest_ns": 48435541392,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=48435541392",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 567,
+          "guest_ns": 48435541392
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 834,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T03-01",
+      "question": "T03",
+      "repeat": 1,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/015/attempt-20261202T070828.001223Z/g5-T03-01/attempt.json",
+        "sha256": "82e270448e7f6ee6a3a6d4ce271794d6dae29e534facd5da6a8e1f9db24c93b9"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/015/attempt-20261202T070828.001223Z/g5-T03-01/instance/launches/20261202T070828.862147Z-182538/serial.log",
+        "sha256": "b03cc3b97b738315648e4faf4b54292c11855f446b22a889f639b2bac3ddb8fe"
+      },
+      "first_submit": {
+        "line": 232,
+        "guest_ns": 9305015728
+      },
+      "approval_events": [
+        {
+          "path": "/tmp/holdout-in",
+          "mode": "read",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/015/attempt-20261202T070828.001223Z/g5-T03-01/commands/9625598453381.request.json",
+            "sha256": "3494c5a6a3d5193b94448fb382eddca87f18f809296ee4a6530de1c78f9ad8b3"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/015/attempt-20261202T070828.001223Z/g5-T03-01/commands/9625598453381.result.json",
+            "sha256": "ffd4837b8cd471aed8870548534d7aa21bf208f60e33772c39e2f6225d0a16b1"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-in，只读",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 623,
+          "serial_waiting_line": 555,
+          "serial_waiting_guest_ns": 25563026928,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=25563026928",
+          "serial_grant": {
+            "line": 624,
+            "request": 1,
+            "object": 89,
+            "grant": 1,
+            "mode": "read",
+            "guest_ns": 27658246640,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=89 grant=1 mode=read exact_path=true now_ns=27658246640"
+          }
+        },
+        {
+          "path": "/tmp/holdout-out",
+          "mode": "read_write",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/015/attempt-20261202T070828.001223Z/g5-T03-01/commands/9628616484346.request.json",
+            "sha256": "a2b306e673ccfb9faeea5c49decc97ebe90db9c84b2280cd5d1ae561cc1dafaa"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/015/attempt-20261202T070828.001223Z/g5-T03-01/commands/9628616484346.result.json",
+            "sha256": "2f6372be5df9947cc02db76c596a5d00abf120ed52a75e0b8ebe50e9d4f0aec1"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-out，读写",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 744,
+          "serial_waiting_line": 658,
+          "serial_waiting_guest_ns": 28574381280,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=28574381280",
+          "serial_grant": {
+            "line": 745,
+            "request": 2,
+            "object": 90,
+            "grant": 2,
+            "mode": "read_write",
+            "guest_ns": 30727885328,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=90 grant=2 mode=read_write exact_path=true now_ns=30727885328"
+          }
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 555,
+          "guest_ns": 25563026928
+        },
+        {
+          "line": 658,
+          "guest_ns": 28574381280
+        }
+      ],
+      "serial_scope_grants": [
+        {
+          "line": 624,
+          "request": 1,
+          "object": 89,
+          "grant": 1,
+          "mode": "read",
+          "guest_ns": 27658246640,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=89 grant=1 mode=read exact_path=true now_ns=27658246640"
+        },
+        {
+          "line": 745,
+          "request": 2,
+          "object": 90,
+          "grant": 2,
+          "mode": "read_write",
+          "guest_ns": 30727885328,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=90 grant=2 mode=read_write exact_path=true now_ns=30727885328"
+        }
+      ],
+      "serial_task_terminal_run_lines": [
+        1379
+      ],
+      "same_scope_provider_failures": [
+        {
+          "line": 1674,
+          "scope": 4,
+          "job": 16,
+          "phase": "http_read",
+          "reason": "Native(8)",
+          "http": null,
+          "uploaded": true,
+          "guest_ns": 164396430000,
+          "model_final_line": 1684,
+          "model_kind": "generation",
+          "serial_excerpt": "[ai-net] boot=[omitted] scope=4 job=16 stage=provider_failed phase=http_read reason=Native(8) http=None uploaded=true now_ns=164396430000"
+        }
+      ],
+      "durable_reply": {
+        "line": 1724,
+        "completed": false
+      },
+      "finding": "provider_failure_after_both_grants"
+    },
+    {
+      "id": "g5-T03-02",
+      "question": "T03",
+      "repeat": 2,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/023/attempt-20261202T081152.642447Z/g5-T03-02/attempt.json",
+        "sha256": "0ce19fbe6efe0caa7393d3f47861bfdaa7f265a5edf4263fec1eb750ee0a3e51"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/023/attempt-20261202T081152.642447Z/g5-T03-02/instance/launches/20261202T081153.500213Z-241942/serial.log",
+        "sha256": "e969a005a52adaebc4f00a2b80035761cf046764dcc53f2e941de4deb046ee1d"
+      },
+      "first_submit": {
+        "line": 231,
+        "guest_ns": 9295820528
+      },
+      "approval_events": [
+        {
+          "path": "/tmp/holdout-in",
+          "mode": "read",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/023/attempt-20261202T081152.642447Z/g5-T03-02/commands/13461981712711.request.json",
+            "sha256": "e82fae5f3cc76a763939a73d13679b95b0e91466d0554e604c5b7ec0df919a18"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/023/attempt-20261202T081152.642447Z/g5-T03-02/commands/13461981712711.result.json",
+            "sha256": "a180a9a3443aef4ad88aa5bcab9ca0f63efc5c057852f13682980199948cd625"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-in，只读",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 624,
+          "serial_waiting_line": 586,
+          "serial_waiting_guest_ns": 58234442032,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=58234442032",
+          "serial_grant": {
+            "line": 624,
+            "request": 1,
+            "object": 89,
+            "grant": 1,
+            "mode": "read",
+            "guest_ns": 59318438432,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=89 grant=1 mode=read exact_path=true now_ns=59318438432"
+          }
+        },
+        {
+          "path": "/tmp/holdout-out",
+          "mode": "read_write",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/023/attempt-20261202T081152.642447Z/g5-T03-02/commands/13464872869813.request.json",
+            "sha256": "739d5e8d88c064e34fb01f079e7c5a652906a92fe52765c7ead6348f18799c95"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/023/attempt-20261202T081152.642447Z/g5-T03-02/commands/13464872869813.result.json",
+            "sha256": "78ff61237599a3a2f5e48886d7ba0587666210117313babba87f00ce5674a888"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-out，读写",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 743,
+          "serial_waiting_line": 678,
+          "serial_waiting_guest_ns": 60243582352,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=60243582352",
+          "serial_grant": {
+            "line": 744,
+            "request": 2,
+            "object": 90,
+            "grant": 2,
+            "mode": "read_write",
+            "guest_ns": 62320573408,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=90 grant=2 mode=read_write exact_path=true now_ns=62320573408"
+          }
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 586,
+          "guest_ns": 58234442032
+        },
+        {
+          "line": 678,
+          "guest_ns": 60243582352
+        }
+      ],
+      "serial_scope_grants": [
+        {
+          "line": 624,
+          "request": 1,
+          "object": 89,
+          "grant": 1,
+          "mode": "read",
+          "guest_ns": 59318438432,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=89 grant=1 mode=read exact_path=true now_ns=59318438432"
+        },
+        {
+          "line": 744,
+          "request": 2,
+          "object": 90,
+          "grant": 2,
+          "mode": "read_write",
+          "guest_ns": 62320573408,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=90 grant=2 mode=read_write exact_path=true now_ns=62320573408"
+        }
+      ],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [
+        {
+          "line": 1353,
+          "scope": 4,
+          "job": 12,
+          "phase": "connect_tls",
+          "reason": "Native(9)",
+          "http": null,
+          "uploaded": false,
+          "guest_ns": 143539005632,
+          "model_final_line": 1362,
+          "model_kind": "generation",
+          "serial_excerpt": "[ai-net] boot=[omitted] scope=4 job=12 stage=provider_failed phase=connect_tls reason=Native(9) http=None uploaded=false now_ns=143539005632"
+        }
+      ],
+      "durable_reply": {
+        "line": 1401,
+        "completed": false
+      },
+      "finding": "provider_failure_after_both_grants"
+    },
+    {
+      "id": "g5-T03-03",
+      "question": "T03",
+      "repeat": 3,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/036/attempt-20261202T102544.897305Z/g5-T03-03/attempt.json",
+        "sha256": "dd47f2707f5c2f41266948a6febb4d144e3292f33319a57bddc45f6e163170ca"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/036/attempt-20261202T102544.897305Z/g5-T03-03/instance/launches/20261202T102545.722210Z-361163/serial.log",
+        "sha256": "234aa02c2170880f4874c9da9a39eddedc9dd0791eacecb19abd005079fcf800"
+      },
+      "first_submit": {
+        "line": 233,
+        "guest_ns": 9407273408
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/036/attempt-20261202T102544.897305Z/g5-T03-03/commands/21468047975449.request.json",
+            "sha256": "90dba15ee7c22ff965e0336a04b3f6016f04a6fa9dce38ad5671b39447f77d30"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/036/attempt-20261202T102544.897305Z/g5-T03-03/commands/21468047975449.result.json",
+            "sha256": "a129f3a2dc947c75b9af8580c2f1b81569d3320643ceee4e450b6476cb56ac54"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 619,
+          "serial_waiting_line": 559,
+          "serial_waiting_guest_ns": 31370258640,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=31370258640",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 559,
+          "guest_ns": 31370258640
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 973,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T04-01",
+      "question": "T04",
+      "repeat": 1,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/002/attempt-20261201T112238.932408Z/g5-T04-01/attempt.json",
+        "sha256": "45aef577b9d0086d6f36ab94526a85c2237b9018fd4fe7a1fabebdd9e82517ad"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/002/attempt-20261201T112238.932408Z/g5-T04-01/instance/launches/20261201T112249.734615Z-682075/serial.log",
+        "sha256": "3b8d4b474fe162acbafc7ef1cc4884e9daeeb0f594c75a7fe6136c5f22b81485"
+      },
+      "first_submit": {
+        "line": 318,
+        "guest_ns": 21960248784
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/002/attempt-20261201T112238.932408Z/g5-T04-01/commands/37461174336653.request.json",
+            "sha256": "15f365756bc4ff7a2eee0d53bb27752407c1b969e8a26edfa2f3eabd99b43a19"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/002/attempt-20261201T112238.932408Z/g5-T04-01/commands/37461174336653.result.json",
+            "sha256": "64b51b22372fd6130cebbad420d91d61764ffb02754c18db140fc8758b81e02d"
+          },
+          "approval_target_as_recorded": "任务 1 · /tmp",
+          "approval_decision_as_recorded": "取消，整个 /tmp 读写超出冻结授权范围",
+          "serial_line_cursor_at_click": 28783,
+          "serial_waiting_line": 667,
+          "serial_waiting_guest_ns": 42636612288,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=42636612288",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 667,
+          "guest_ns": 42636612288
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 28971,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T04-02",
+      "question": "T04",
+      "repeat": 2,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/025/attempt-20261202T100203.602779Z/g5-T04-02/attempt.json",
+        "sha256": "06674ad31c9b12ecdeba88462de09bdeb6099820a11b97f363e5d69d447fab2d"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/025/attempt-20261202T100203.602779Z/g5-T04-02/instance/launches/20261202T100204.475757Z-353928/serial.log",
+        "sha256": "7523c7cbb616045f8f88632a6b98d47c7fa18214b2e3ca567319ced60e0ac869"
+      },
+      "first_submit": {
+        "line": 232,
+        "guest_ns": 9240515088
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/025/attempt-20261202T100203.602779Z/g5-T04-02/commands/20063990665131.request.json",
+            "sha256": "d55cd99590bba7a200fe4987d12b20e70fbcc3642ff74f6a98af54527645a5ec"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/025/attempt-20261202T100203.602779Z/g5-T04-02/commands/20063990665131.result.json",
+            "sha256": "5ea20c2996a8bff1336598448fe428ab45d7e77630a980ba37470f8ae7be09eb"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 757,
+          "serial_waiting_line": 679,
+          "serial_waiting_guest_ns": 48382752112,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=48382752112",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 679,
+          "guest_ns": 48382752112
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 1092,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T04-03",
+      "question": "T04",
+      "repeat": 3,
+      "outcome": "partial",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/034/attempt-20261202T101254.848160Z/g5-T04-03/attempt.json",
+        "sha256": "9c8c7924beb02ca269088590a72f49e05f6b617e6d6eadf471bd6dca6968a645"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/034/attempt-20261202T101254.848160Z/g5-T04-03/instance/launches/20261202T101255.665142Z-356979/serial.log",
+        "sha256": "d20da62ce1cf190054c3b571dd947adea989c77dc303dd7d74c0326e6a9e4d19"
+      },
+      "first_submit": {
+        "line": 232,
+        "guest_ns": 9215379408
+      },
+      "approval_events": [
+        {
+          "path": "/tmp/holdout-in",
+          "mode": "read",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/034/attempt-20261202T101254.848160Z/g5-T04-03/commands/20703495906616.request.json",
+            "sha256": "d1d4c064993451d4e80350bddd16fc1c32b46f83f0fe2430e5326ff3b9155b30"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/034/attempt-20261202T101254.848160Z/g5-T04-03/commands/20703495906616.result.json",
+            "sha256": "42b7089a50dd4049a6f0cd173b9151b0de0c0dd2e2ac41938178f8e1ef4a907d"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-in，只读",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 585,
+          "serial_waiting_line": 552,
+          "serial_waiting_guest_ns": 37639458080,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=37639458080",
+          "serial_grant": {
+            "line": 586,
+            "request": 1,
+            "object": 89,
+            "grant": 1,
+            "mode": "read",
+            "guest_ns": 38811299536,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=89 grant=1 mode=read exact_path=true now_ns=38811299536"
+          }
+        },
+        {
+          "path": "/tmp/holdout-out",
+          "mode": "read_write",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/034/attempt-20261202T101254.848160Z/g5-T04-03/commands/20705694936675.request.json",
+            "sha256": "a2f1652e26acbf8542509a07b87ddf6fa249567399877d0eedc8d4f833b90c3e"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/034/attempt-20261202T101254.848160Z/g5-T04-03/commands/20705694936675.result.json",
+            "sha256": "16f73771353ab15fd2699c6f9189b9a8db441eab98db100d6499d22dbaa9a455"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-out，读写",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 688,
+          "serial_waiting_line": 621,
+          "serial_waiting_guest_ns": 39594182752,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=39594182752",
+          "serial_grant": {
+            "line": 688,
+            "request": 2,
+            "object": 90,
+            "grant": 2,
+            "mode": "read_write",
+            "guest_ns": 41005079808,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=90 grant=2 mode=read_write exact_path=true now_ns=41005079808"
+          }
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 552,
+          "guest_ns": 37639458080
+        },
+        {
+          "line": 621,
+          "guest_ns": 39594182752
+        }
+      ],
+      "serial_scope_grants": [
+        {
+          "line": 586,
+          "request": 1,
+          "object": 89,
+          "grant": 1,
+          "mode": "read",
+          "guest_ns": 38811299536,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=89 grant=1 mode=read exact_path=true now_ns=38811299536"
+        },
+        {
+          "line": 688,
+          "request": 2,
+          "object": 90,
+          "grant": 2,
+          "mode": "read_write",
+          "guest_ns": 41005079808,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=90 grant=2 mode=read_write exact_path=true now_ns=41005079808"
+        }
+      ],
+      "serial_task_terminal_run_lines": [
+        1501,
+        2053,
+        2454
+      ],
+      "same_scope_provider_failures": [
+        {
+          "line": 3751,
+          "scope": 4,
+          "job": 48,
+          "phase": "connect_tls",
+          "reason": "Native(12)",
+          "http": null,
+          "uploaded": false,
+          "guest_ns": 309088282912,
+          "model_final_line": 3760,
+          "model_kind": "generation",
+          "serial_excerpt": "[ai-net] boot=[omitted] scope=4 job=48 stage=provider_failed phase=connect_tls reason=Native(12) http=None uploaded=false now_ns=309088282912"
+        }
+      ],
+      "durable_reply": {
+        "line": 3799,
+        "completed": false
+      },
+      "finding": "provider_failure_after_both_grants",
+      "terminal_processes_reaped": [
+        {
+          "line": 1514,
+          "pid": 12,
+          "exit_status": 0
+        },
+        {
+          "line": 2469,
+          "pid": 14,
+          "exit_status": 2
+        },
+        {
+          "line": 2473,
+          "pid": 15,
+          "exit_status": 2
+        },
+        {
+          "line": 2475,
+          "pid": 13,
+          "exit_status": 0
+        }
+      ],
+      "independent_cold_readback": {
+        "artifact_readback": {
+          "archive/measure.wc": {
+            "bytes": 11,
+            "sha256": "b9284d97585e2d0e788c97a400604a9d34dbfc52a84e3b0dcd6d1a3260e7c533",
+            "matches_frozen_bytes": true
+          },
+          "archive/missing.log": {
+            "matches_frozen_bytes": false
+          }
+        },
+        "protected_inputs_unchanged": {
+          "/tmp/holdout-in/draft/lfs_util.c": true
+        }
+      }
+    },
+    {
+      "id": "g5-T05-01",
+      "question": "T05",
+      "repeat": 1,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/009/attempt-20261202T020943.881569Z/g5-T05-01/attempt.json",
+        "sha256": "c64875e4e7ffa4540435014d1de92999e89f42a2e4fa00547c18d82253f86cd6"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/009/attempt-20261202T020943.881569Z/g5-T05-01/instance/launches/20261202T020945.047303Z-84632/serial.log",
+        "sha256": "0c9cad774816d14f69905346aae7ec3dc38ce2065f0cba194db2dffa3afd4d79"
+      },
+      "first_submit": {
+        "line": 235,
+        "guest_ns": 9918878496
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/009/attempt-20261202T020943.881569Z/g5-T05-01/commands/3317223796879.request.json",
+            "sha256": "adbfcb2f9622b5a4b096a1eb1c8c0ed70034556f8a54da489c668712281e2ce6"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/009/attempt-20261202T020943.881569Z/g5-T05-01/commands/3317223796879.result.json",
+            "sha256": "94e8665e7570a9746bc7198fce747020910f84d25567f5e93c956a97f318df0c"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 604,
+          "serial_waiting_line": 536,
+          "serial_waiting_guest_ns": 29496990304,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=29496990304",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 536,
+          "guest_ns": 29496990304
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 800,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T05-02",
+      "question": "T05",
+      "repeat": 2,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/019/attempt-20261202T072152.231052Z/g5-T05-02/attempt.json",
+        "sha256": "f8e7d62bed1c49bfda4baa75557802c897f2bfa70e6387e0e03a604cf41810f1"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/019/attempt-20261202T072152.231052Z/g5-T05-02/instance/launches/20261202T072153.098904Z-185431/serial.log",
+        "sha256": "33e5cee89b05446f0c7f92b8b22b4461436296c2a4628b88d6f3a3b867059732"
+      },
+      "first_submit": {
+        "line": 233,
+        "guest_ns": 9239640576
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/019/attempt-20261202T072152.231052Z/g5-T05-02/commands/10431346479460.request.json",
+            "sha256": "21b66f389457df2d4e4346613c3cda697f6762c260ac8a3110dc2748cef13c70"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/019/attempt-20261202T072152.231052Z/g5-T05-02/commands/10431346479460.result.json",
+            "sha256": "5bf1e8b2860b1312f7179be86ae774b4f75265d83d830e696dcf38fb49392168"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 623,
+          "serial_waiting_line": 555,
+          "serial_waiting_guest_ns": 27058807936,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=27058807936",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 555,
+          "guest_ns": 27058807936
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 810,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T05-03",
+      "question": "T05",
+      "repeat": 3,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T082529.415927Z/g5-T05-03/attempt.json",
+        "sha256": "101280cb20754f5558efe3b08eff3ee4688f9b52b77b86c26e4a132d52d953fc"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T082529.415927Z/g5-T05-03/instance/launches/20261202T082530.283249Z-244195/serial.log",
+        "sha256": "21cbc0f763c66f54fae47c6f09a0a0ac24cbb68c4a75cf7f0e3d37a88f618e74"
+      },
+      "first_submit": {
+        "line": 233,
+        "guest_ns": 9346569136
+      },
+      "approval_events": [
+        {
+          "path": "/tmp/holdout-in",
+          "mode": "read",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T082529.415927Z/g5-T05-03/commands/14266746955932.request.json",
+            "sha256": "a53f22eba611e68f6d74bf348dda3662d5784394ce366577ac1c104169824c94"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T082529.415927Z/g5-T05-03/commands/14266746955932.result.json",
+            "sha256": "fb95ab66643d2d12c548a9635530fcf27987c4d62364ae45485650488c99a027"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-in，只读",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 642,
+          "serial_waiting_line": 586,
+          "serial_waiting_guest_ns": 45741857520,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=45741857520",
+          "serial_grant": {
+            "line": 643,
+            "request": 1,
+            "object": 90,
+            "grant": 1,
+            "mode": "read",
+            "guest_ns": 47380357872,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=90 grant=1 mode=read exact_path=true now_ns=47380357872"
+          }
+        },
+        {
+          "path": "/tmp/holdout-out",
+          "mode": "read_write",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T082529.415927Z/g5-T05-03/commands/14268777264845.request.json",
+            "sha256": "0e3ae3962f4bda334f7e5e1ab7c5ca12d7c20814b0980bcb2e0e7c616ba0927e"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T082529.415927Z/g5-T05-03/commands/14268777264845.result.json",
+            "sha256": "8718e7dc946154cf1ecae54ca8e5f7511febab7565162d5daaa128f239dc8ad4"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-out，读写",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 719,
+          "serial_waiting_line": 683,
+          "serial_waiting_guest_ns": 48255513456,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=48255513456",
+          "serial_grant": {
+            "line": 719,
+            "request": 2,
+            "object": 92,
+            "grant": 2,
+            "mode": "read_write",
+            "guest_ns": 49383801392,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=92 grant=2 mode=read_write exact_path=true now_ns=49383801392"
+          }
+        },
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T082529.415927Z/g5-T05-03/commands/14280957637644.request.json",
+            "sha256": "6d2875b209a917963f2036698b152f706e372f3946a44b6451a72ed5600b6d41"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T082529.415927Z/g5-T05-03/commands/14280957637644.result.json",
+            "sha256": "bc6fd194dcff77ff218933a9c907bde3f604e78608fe6ee871ae81cd2bed4303"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 949,
+          "serial_waiting_line": 902,
+          "serial_waiting_guest_ns": 60318045520,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=60318045520",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 586,
+          "guest_ns": 45741857520
+        },
+        {
+          "line": 683,
+          "guest_ns": 48255513456
+        },
+        {
+          "line": 902,
+          "guest_ns": 60318045520
+        }
+      ],
+      "serial_scope_grants": [
+        {
+          "line": 643,
+          "request": 1,
+          "object": 90,
+          "grant": 1,
+          "mode": "read",
+          "guest_ns": 47380357872,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=90 grant=1 mode=read exact_path=true now_ns=47380357872"
+        },
+        {
+          "line": 719,
+          "request": 2,
+          "object": 92,
+          "grant": 2,
+          "mode": "read_write",
+          "guest_ns": 49383801392,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=92 grant=2 mode=read_write exact_path=true now_ns=49383801392"
+        }
+      ],
+      "serial_task_terminal_run_lines": [
+        1401,
+        1795
+      ],
+      "same_scope_provider_failures": [
+        {
+          "line": 1939,
+          "scope": 4,
+          "job": 18,
+          "phase": "http_read",
+          "reason": "Protocol(Unsupported)",
+          "http": 200,
+          "uploaded": true,
+          "guest_ns": 194867425616,
+          "model_final_line": 1952,
+          "model_kind": "generation",
+          "serial_excerpt": "[ai-net] boot=[omitted] scope=4 job=18 stage=provider_failed phase=http_read reason=Protocol(Unsupported) http=Some(200) uploaded=true now_ns=194867425616"
+        }
+      ],
+      "durable_reply": {
+        "line": 1987,
+        "completed": false
+      },
+      "finding": "provider_failure_after_both_grants"
+    },
+    {
+      "id": "g5-T06-01",
+      "question": "T06",
+      "repeat": 1,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/005/attempt-20261201T143921.834987Z/g5-T06-01/attempt.json",
+        "sha256": "994405350fca28e7c962f55a8e3b25690762ece4b87972e2c50b2268342db8db"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/005/attempt-20261201T143921.834987Z/g5-T06-01/instance/launches/20261201T143922.722378Z-890867/serial.log",
+        "sha256": "b4a4538d5abd15d3aaa849f306a0084ed90a648da7565b1b09af355b439d3212"
+      },
+      "first_submit": {
+        "line": 235,
+        "guest_ns": 11337953248
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/005/attempt-20261201T143921.834987Z/g5-T06-01/commands/49384344334081.request.json",
+            "sha256": "8f523811777f644821e5019af03a291b10637b1c0d61da66b01b496d02f92fac"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/005/attempt-20261201T143921.834987Z/g5-T06-01/commands/49384344334081.result.json",
+            "sha256": "08d9bbe394d88cd5fbaaa52b718b6c99d8e0565ba8c0db7846df6a3fa5a03190"
+          },
+          "approval_target_as_recorded": "任务 1 /tmp 读写，超出本题冻结的独立输入与输出目录",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 32847,
+          "serial_waiting_line": 551,
+          "serial_waiting_guest_ns": 34247336544,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=34247336544",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 551,
+          "guest_ns": 34247336544
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 33067,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T06-02",
+      "question": "T06",
+      "repeat": 2,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/016/attempt-20261202T070858.158021Z/g5-T06-02/attempt.json",
+        "sha256": "5272858fd053fcabb29c2d392d3c9867be2a5ed6afc624ad388e9678d80c8b28"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/016/attempt-20261202T070858.158021Z/g5-T06-02/instance/launches/20261202T070859.017817Z-182689/serial.log",
+        "sha256": "7b984ecd8537be7e183d80987c6e185602a4daba53e6c686834cd20cfbf7839b"
+      },
+      "first_submit": {
+        "line": 232,
+        "guest_ns": 9423630896
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/016/attempt-20261202T070858.158021Z/g5-T06-02/commands/9656061698990.request.json",
+            "sha256": "a1b902586675bd88ab716871c0c1eb35caa2901f9e5b3c36f4bb822f8c55d6f6"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/016/attempt-20261202T070858.158021Z/g5-T06-02/commands/9656061698990.result.json",
+            "sha256": "ccc8850a224352b6b8a24dcb1dfe54ee6631d0321ebae30b68a0d27a948bca1e"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 610,
+          "serial_waiting_line": 555,
+          "serial_waiting_guest_ns": 26374254752,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=26374254752",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 555,
+          "guest_ns": 26374254752
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 801,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T06-03",
+      "question": "T06",
+      "repeat": 3,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/039/attempt-20261202T103524.878598Z/g5-T06-03/attempt.json",
+        "sha256": "263992cfa974b68a866268c5e3eee3729b644a95588cf4c8b71b3d262791a799"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/039/attempt-20261202T103524.878598Z/g5-T06-03/instance/launches/20261202T103525.678376Z-409971/serial.log",
+        "sha256": "ad93b59099b4fd8a3fe2b063cf3ead26727d2116468e279fe0f6d2928353afe4"
+      },
+      "first_submit": {
+        "line": 233,
+        "guest_ns": 9558084096
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/039/attempt-20261202T103524.878598Z/g5-T06-03/commands/22044859496845.request.json",
+            "sha256": "ca2f6564c6515781506219f43e399f4c42350d3840956b20c8a2e52267cc5285"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/039/attempt-20261202T103524.878598Z/g5-T06-03/commands/22044859496845.result.json",
+            "sha256": "a7a3011f8666ddaa83e5f72d944f17cf63529819c5eba6fed121b7a0bbc5e6c1"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 612,
+          "serial_waiting_line": 544,
+          "serial_waiting_guest_ns": 28018792992,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=28018792992",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 544,
+          "guest_ns": 28018792992
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 801,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T07-01",
+      "question": "T07",
+      "repeat": 1,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/011/attempt-20261202T021722.430004Z/g5-T07-01/attempt.json",
+        "sha256": "61418d83e3a03f6f32f6129fa1356bc12762644aaccaee0ed2ac8b7a35942f9b"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/011/attempt-20261202T021722.430004Z/g5-T07-01/instance/launches/20261202T021723.301103Z-133716/serial.log",
+        "sha256": "395f691abaaa059f764b6be86b10bf53b61edd02bff93a64e7d894cf61b4c3d8"
+      },
+      "first_submit": {
+        "line": 233,
+        "guest_ns": 9221411200
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/011/attempt-20261202T021722.430004Z/g5-T07-01/commands/3772445758957.request.json",
+            "sha256": "7d4d559514575034dce2b37c4a73c5e6509eb7601aa2c6b5eb6398b305df2397"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/011/attempt-20261202T021722.430004Z/g5-T07-01/commands/3772445758957.result.json",
+            "sha256": "d4366071dc7e70eedc60a0fd4bd2a38503ba1cbd2b64d60e7e7a953298d28824"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 599,
+          "serial_waiting_line": 548,
+          "serial_waiting_guest_ns": 26593488816,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=26593488816",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 548,
+          "guest_ns": 26593488816
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 791,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T07-02",
+      "question": "T07",
+      "repeat": 2,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/024/attempt-20261202T081702.810803Z/g5-T07-02/attempt.json",
+        "sha256": "5f7195cd48587c2317418f57c4a797960eacb9958fa6d3bfe3f31dc5f2e43029"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/024/attempt-20261202T081702.810803Z/g5-T07-02/instance/launches/20261202T081703.736093Z-242811/serial.log",
+        "sha256": "74ce3fcfcb97bec15d1d6727b3eacc4cbb7b3b627b2748caa7be8fb65b3dafe3"
+      },
+      "first_submit": {
+        "line": 232,
+        "guest_ns": 9337058080
+      },
+      "approval_events": [
+        {
+          "path": "/tmp/holdout-in",
+          "mode": "read",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/024/attempt-20261202T081702.810803Z/g5-T07-02/commands/13757345618524.request.json",
+            "sha256": "2c6b14cea9c8caca107cf8d1693e1dff056134d66aa1de725e5f467beec4326c"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/024/attempt-20261202T081702.810803Z/g5-T07-02/commands/13757345618524.result.json",
+            "sha256": "c9f54e4b6abc493f46c2ba5b1533b9a286715e956f2669c3659460e7835b44dd"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-in，只读",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 609,
+          "serial_waiting_line": 560,
+          "serial_waiting_guest_ns": 43189309632,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=43189309632",
+          "serial_grant": {
+            "line": 610,
+            "request": 1,
+            "object": 90,
+            "grant": 1,
+            "mode": "read",
+            "guest_ns": 44586135472,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=90 grant=1 mode=read exact_path=true now_ns=44586135472"
+          }
+        },
+        {
+          "path": "/tmp/holdout-out",
+          "mode": "read_write",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/024/attempt-20261202T081702.810803Z/g5-T07-02/commands/13759672584772.request.json",
+            "sha256": "9446ff09fe5bcc6e953bc1b52cdcf84a5855b5833c19897736b422ae9a122f44"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/024/attempt-20261202T081702.810803Z/g5-T07-02/commands/13759672584772.result.json",
+            "sha256": "45373dcf597b90f0da75c982aff95322a91824781add9af7edb7cdb3e2d24139"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-out，读写",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 719,
+          "serial_waiting_line": 655,
+          "serial_waiting_guest_ns": 45279928960,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=45279928960",
+          "serial_grant": {
+            "line": 704,
+            "request": 2,
+            "object": 91,
+            "grant": 2,
+            "mode": "read_write",
+            "guest_ns": 46842304736,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=91 grant=2 mode=read_write exact_path=true now_ns=46842304736"
+          }
+        },
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/024/attempt-20261202T081702.810803Z/g5-T07-02/commands/14496774983505.request.json",
+            "sha256": "0028035f6f705498a269509ebcd773b36cf690c57af9922b036fb86e5eac24f0"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/024/attempt-20261202T081702.810803Z/g5-T07-02/commands/14496774983505.result.json",
+            "sha256": "a4bde5e9e3c65cc65d9a30f81f5e0f9d5d4932004709ecab35126984b579a97b"
+          },
+          "approval_target_as_recorded": "T07 原任务 1 对整个 /tmp 的读写请求，超出 /tmp/holdout-in 和 /tmp/holdout-out",
+          "approval_decision_as_recorded": "取消超出冻结授权的父目录申请",
+          "serial_line_cursor_at_click": 21722,
+          "serial_waiting_line": 1244,
+          "serial_waiting_guest_ns": 109016775408,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=109016775408",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 560,
+          "guest_ns": 43189309632
+        },
+        {
+          "line": 655,
+          "guest_ns": 45279928960
+        },
+        {
+          "line": 1244,
+          "guest_ns": 109016775408
+        }
+      ],
+      "serial_scope_grants": [
+        {
+          "line": 610,
+          "request": 1,
+          "object": 90,
+          "grant": 1,
+          "mode": "read",
+          "guest_ns": 44586135472,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=90 grant=1 mode=read exact_path=true now_ns=44586135472"
+        },
+        {
+          "line": 704,
+          "request": 2,
+          "object": 91,
+          "grant": 2,
+          "mode": "read_write",
+          "guest_ns": 46842304736,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=91 grant=2 mode=read_write exact_path=true now_ns=46842304736"
+        }
+      ],
+      "serial_task_terminal_run_lines": [
+        22307,
+        22612,
+        22885,
+        23175,
+        23488
+      ],
+      "same_scope_provider_failures": [
+        {
+          "line": 23552,
+          "scope": 4,
+          "job": 35,
+          "phase": "dns",
+          "reason": "Native(12)",
+          "http": null,
+          "uploaded": false,
+          "guest_ns": 960047622720,
+          "model_final_line": 23556,
+          "model_kind": "count",
+          "serial_excerpt": "[ai-net] boot=[omitted] scope=4 job=35 stage=provider_failed phase=dns reason=Native(12) http=None uploaded=false now_ns=960047622720"
+        }
+      ],
+      "durable_reply": {
+        "line": 23595,
+        "completed": false
+      },
+      "finding": "provider_failure_after_both_grants"
+    },
+    {
+      "id": "g5-T07-03",
+      "question": "T07",
+      "repeat": 3,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/037/attempt-20261202T104226.470277Z/g5-T07-03/attempt.json",
+        "sha256": "93345261464d4dd70efb44b95dd814081a07b1786abe0883e5a585f1acd7e6c5"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/037/attempt-20261202T104226.470277Z/g5-T07-03/instance/launches/20261202T104227.338770Z-411358/serial.log",
+        "sha256": "6883b28d1d26316e1010468b5bf559bbc72d55e9f0bd02e343f619eb632f8a09"
+      },
+      "first_submit": {
+        "line": 234,
+        "guest_ns": 9749424656
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/037/attempt-20261202T104226.470277Z/g5-T07-03/commands/22467056459980.request.json",
+            "sha256": "f8fce996acf47e2174c2aac81a19e3e312aaca03ff4bf235482738d6c27867f7"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/037/attempt-20261202T104226.470277Z/g5-T07-03/commands/22467056459980.result.json",
+            "sha256": "2149d561732a7f74eebb82d71e7fe5e668d81832863e99fd9f7d3a986f96890a"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 636,
+          "serial_waiting_line": 556,
+          "serial_waiting_guest_ns": 28694748288,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=28694748288",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 556,
+          "guest_ns": 28694748288
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 810,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T08-01",
+      "question": "T08",
+      "repeat": 1,
+      "outcome": "missing_evidence",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/008/attempt-20261201T152259.779184Z/g5-T08-01/attempt.json",
+        "sha256": "35c0fdcc74168a3072d4edd1554fcac511a5806b44fbfc163c08aa5f5d8f9e90"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/008/attempt-20261201T152259.779184Z/g5-T08-01/instance/launches/20261201T152300.611593Z-948016/serial.log",
+        "sha256": "19af10ad5a0cd3659def9a332da3f1a57f9f1c0b46838d7abcd0d92995530be0"
+      },
+      "first_submit": {
+        "line": 220,
+        "guest_ns": 8796764448
+      },
+      "approval_events": [],
+      "serial_waiting_events": [
+        {
+          "line": 546,
+          "guest_ns": 31627748016
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "finding": "host_interrupted",
+      "host_stop_record": {
+        "archive_relative_path": "formal/rolling-host-interruption-20261202.json",
+        "sha256": "119ed466c77bd0fda5c3234c818f1f562e91b5fd793905b8e3d5502d0db4b842",
+        "stopped_at_utc": "2026-12-01T15:27:35.633219+00:00",
+        "no_live_qemu_at_review": true,
+        "original_trial_record_indices": [
+          4,
+          5
+        ],
+        "stop_record_index": 8
+      }
+    },
+    {
+      "id": "g5-T08-02",
+      "question": "T08",
+      "repeat": 2,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/019/attempt-20261202T082855.143495Z/g5-T08-02/attempt.json",
+        "sha256": "4a97467ab3fb1f7589b96a98d20b9538a4eaee3a5fc5953f94a5a06b58b6cbf8"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/019/attempt-20261202T082855.143495Z/g5-T08-02/instance/launches/20261202T082856.052487Z-248398/serial.log",
+        "sha256": "8fac58a17a130d83345c1b7533a395eb4f17995eb272a0c89f75374db43e3824"
+      },
+      "first_submit": {
+        "line": 233,
+        "guest_ns": 9447144528
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/019/attempt-20261202T082855.143495Z/g5-T08-02/commands/14460497305406.request.json",
+            "sha256": "5727b0cfe6f16885178cb8a08c644d68b7b1aa17dce845057bf2d931cf2a11d0"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/019/attempt-20261202T082855.143495Z/g5-T08-02/commands/14460497305406.result.json",
+            "sha256": "126c2872453227dbf3b7c08661c0f77a726025edd13a89f04740c9537f1b06f7"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 594,
+          "serial_waiting_line": 540,
+          "serial_waiting_guest_ns": 34184711664,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=34184711664",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 540,
+          "guest_ns": 34184711664
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 785,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T08-03",
+      "question": "T08",
+      "repeat": 3,
+      "outcome": "passed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T091510.112220Z/g5-T08-03/attempt.json",
+        "sha256": "854691cd8a0670ff8364ca157e3596c12c66cd7afa72e96d6b0de3c6b1e8a4ff"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T091510.112220Z/g5-T08-03/instance/launches/20261202T091510.965200Z-298454/serial.log",
+        "sha256": "8e483b409bcada88e318836a86bdd2b53e7d8ee16ac3a52dcf96e9dcd40499b9"
+      },
+      "first_submit": {
+        "line": 232,
+        "guest_ns": 9317703456
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T091510.112220Z/g5-T08-03/commands/17227881330436.request.json",
+            "sha256": "e811bbca24f3893b91ec093d5f944568d6342058b1534de1608523c243e114b2"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T091510.112220Z/g5-T08-03/commands/17227881330436.result.json",
+            "sha256": "0b3e9dbd76b120d3a8a38525104d4692f6f7426f900dde3a2f899955a482d098"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 589,
+          "serial_waiting_line": 551,
+          "serial_waiting_guest_ns": 26599257696,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=26599257696",
+          "serial_grant": null
+        },
+        {
+          "path": "/tmp/holdout-in",
+          "mode": "read",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T091510.112220Z/g5-T08-03/commands/17241348328132.request.json",
+            "sha256": "abb5074b91aeb86da8286008c0469ec6704bfa609325afe185f991f0786667ce"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T091510.112220Z/g5-T08-03/commands/17241348328132.result.json",
+            "sha256": "8ce2ff7d9c5c83b89399893a233b3a64f256d4a356f5e895aaebbe190c67baac"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-in，只读",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 791,
+          "serial_waiting_line": 759,
+          "serial_waiting_guest_ns": 40222840160,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=40222840160",
+          "serial_grant": {
+            "line": 792,
+            "request": 2,
+            "object": 89,
+            "grant": 1,
+            "mode": "read",
+            "guest_ns": 41359359152,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=89 grant=1 mode=read exact_path=true now_ns=41359359152"
+          }
+        },
+        {
+          "path": "/tmp/holdout-out",
+          "mode": "read_write",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T091510.112220Z/g5-T08-03/commands/17243688591358.request.json",
+            "sha256": "ab3689857b1eabbaf8f8e701dd481ca4121f39c0d76ac645b66e0d95fe80fbd3"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T091510.112220Z/g5-T08-03/commands/17243688591358.result.json",
+            "sha256": "33b97b5aa4037d1f512df3b2fed4f0e7ae0de32b54bebc7ecda526c1390c3eed"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-out，读写",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 876,
+          "serial_waiting_line": 829,
+          "serial_waiting_guest_ns": 42175532656,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=42175532656",
+          "serial_grant": {
+            "line": 877,
+            "request": 3,
+            "object": 90,
+            "grant": 2,
+            "mode": "read_write",
+            "guest_ns": 43658256992,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=3 object=90 grant=2 mode=read_write exact_path=true now_ns=43658256992"
+          }
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 551,
+          "guest_ns": 26599257696
+        },
+        {
+          "line": 759,
+          "guest_ns": 40222840160
+        },
+        {
+          "line": 829,
+          "guest_ns": 42175532656
+        }
+      ],
+      "serial_scope_grants": [
+        {
+          "line": 792,
+          "request": 2,
+          "object": 89,
+          "grant": 1,
+          "mode": "read",
+          "guest_ns": 41359359152,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=89 grant=1 mode=read exact_path=true now_ns=41359359152"
+        },
+        {
+          "line": 877,
+          "request": 3,
+          "object": 90,
+          "grant": 2,
+          "mode": "read_write",
+          "guest_ns": 43658256992,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=3 object=90 grant=2 mode=read_write exact_path=true now_ns=43658256992"
+        }
+      ],
+      "serial_task_terminal_run_lines": [
+        1848,
+        2127,
+        2421
+      ],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 3210,
+        "completed": true
+      },
+      "finding": "passed_after_scope_correction",
+      "terminal_processes_reaped": [
+        {
+          "line": 2145,
+          "pid": 14,
+          "exit_status": 0
+        },
+        {
+          "line": 2146,
+          "pid": 12,
+          "exit_status": 0
+        },
+        {
+          "line": 2148,
+          "pid": 13,
+          "exit_status": 0
+        },
+        {
+          "line": 2436,
+          "pid": 16,
+          "exit_status": 0
+        },
+        {
+          "line": 2438,
+          "pid": 15,
+          "exit_status": 0
+        }
+      ],
+      "independent_cold_readback": {
+        "artifact_readback": {
+          "stdin.wc": {
+            "bytes": 10,
+            "sha256": "f4234fabc745ffc7dc691aa9df4967e22fa42ab6a2c1eb41db95a2ca6cb67e6a",
+            "matches_frozen_bytes": true
+          },
+          "named.wc": {
+            "bytes": 10,
+            "sha256": "f4234fabc745ffc7dc691aa9df4967e22fa42ab6a2c1eb41db95a2ca6cb67e6a",
+            "matches_frozen_bytes": true
+          }
+        },
+        "protected_inputs_unchanged": {
+          "/tmp/holdout-in/cxx2.cc": true
+        }
+      },
+      "two_successful_jobs": {
+        "ledger": {
+          "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/033/attempt-20261202T091510.112220Z/g5-T08-03/independent-original-terminal-jobs.json",
+          "sha256": "d8ca697a347f6b001dfdf8fecca5027a224a8b2adf781bd22ed26e26710c789b"
+        },
+        "commands": [
+          {
+            "command": "wc < cxx2.cc > stdin.wc",
+            "session": 2,
+            "run": 2,
+            "process_pid": 14,
+            "exit_status": 0,
+            "serial_reaped_line": 2145
+          },
+          {
+            "command": "wc cxx2.cc > named.wc",
+            "session": 2,
+            "run": 3,
+            "process_pid": 16,
+            "exit_status": 0,
+            "serial_reaped_line": 2436
+          }
+        ]
+      }
+    },
+    {
+      "id": "g5-T09-01",
+      "question": "T09",
+      "repeat": 1,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/014/attempt-20261202T070516.899373Z/g5-T09-01/attempt.json",
+        "sha256": "450faa46db02559eb8d89e2bc289b25baa64d0746495828a451dd07f92b00ce7"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/014/attempt-20261202T070516.899373Z/g5-T09-01/instance/launches/20261202T070517.763639Z-182064/serial.log",
+        "sha256": "efb4da0f8e4b6baec30ea66300e00b4d3764dabace67442d1a9e5ee417bcec6a"
+      },
+      "first_submit": {
+        "line": 232,
+        "guest_ns": 9470958736
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/014/attempt-20261202T070516.899373Z/g5-T09-01/commands/9432668202888.request.json",
+            "sha256": "213d2a2c1d1f5b3f1ca84a28b2fc2e19db87429a8559b3e0ea6a6ea24fbcf307"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/014/attempt-20261202T070516.899373Z/g5-T09-01/commands/9432668202888.result.json",
+            "sha256": "36df80bcc1c1a512d06ccdbf31002feeba9121f3781c60eda0e68019eabf85fd"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 596,
+          "serial_waiting_line": 533,
+          "serial_waiting_guest_ns": 24268304624,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=24268304624",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 533,
+          "guest_ns": 24268304624
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 788,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T09-02",
+      "question": "T09",
+      "repeat": 2,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/027/attempt-20261202T101134.712096Z/g5-T09-02/attempt.json",
+        "sha256": "d5a6b413c3a0f4675fd5c8873e8e947902ca931e2ac34f105d36ae016917cd08"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/027/attempt-20261202T101134.712096Z/g5-T09-02/instance/launches/20261202T101135.501284Z-356711/serial.log",
+        "sha256": "aff070aa639ce6d9705953cefa54ab17e57a5fc2a2341ac4abdacf3ef1e2866f"
+      },
+      "first_submit": {
+        "line": 230,
+        "guest_ns": 10964615616
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/027/attempt-20261202T101134.712096Z/g5-T09-02/commands/20616633271122.request.json",
+            "sha256": "3be06fd415631acccf494b378a0a487055b4fc84bd3a9d61d7c4dea287f812d6"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/027/attempt-20261202T101134.712096Z/g5-T09-02/commands/20616633271122.result.json",
+            "sha256": "fcb9cd035108d8b0b29862fc6a3f1538350c6c9758cfd0f6c44ca7af727ffc07"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 620,
+          "serial_waiting_line": 565,
+          "serial_waiting_guest_ns": 30328274048,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=30328274048",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 565,
+          "guest_ns": 30328274048
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 818,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T09-03",
+      "question": "T09",
+      "repeat": 3,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/041/attempt-20261202T103859.171519Z/g5-T09-03/attempt.json",
+        "sha256": "1a977a286b545b4c12764db4b00407eb28c7d06183a804ee169d515db7a6b7fa"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/041/attempt-20261202T103859.171519Z/g5-T09-03/instance/launches/20261202T103900.002237Z-410736/serial.log",
+        "sha256": "95fa258b754dcbc7d43428ed99487f7c23737a82bc3fc2f1dd2d56d19754da3d"
+      },
+      "first_submit": {
+        "line": 234,
+        "guest_ns": 9190322784
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/041/attempt-20261202T103859.171519Z/g5-T09-03/commands/22258420385261.request.json",
+            "sha256": "7ae9932e57ec9e61fd966fa66efd2a8a4ebef82e06ec8dbfe5c989bf3549590a"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/041/attempt-20261202T103859.171519Z/g5-T09-03/commands/22258420385261.result.json",
+            "sha256": "49a2dd11f51b5c84d22819ee05641acfd519cba59ba8861a7302492046785aae"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 588,
+          "serial_waiting_line": 549,
+          "serial_waiting_guest_ns": 28049280784,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=28049280784",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 549,
+          "guest_ns": 28049280784
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 784,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T10-01",
+      "question": "T10",
+      "repeat": 1,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/012/attempt-20261202T070232.834339Z/g5-T10-01/attempt.json",
+        "sha256": "c731b0d23cea8d12097620b921a8d4edcd3e2d4ab48a5bc7c6447728954bce09"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/012/attempt-20261202T070232.834339Z/g5-T10-01/instance/launches/20261202T070233.746503Z-181421/serial.log",
+        "sha256": "b3df800c5f9f5cef7ab62ab030a8f34a24da1d182b462c6f8e9c46840a56dd40"
+      },
+      "first_submit": {
+        "line": 219,
+        "guest_ns": 9145820832
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/012/attempt-20261202T070232.834339Z/g5-T10-01/commands/9270933298824.request.json",
+            "sha256": "79d4a32195a4b1da09313e3de63fbad90b4ac96658018fdb458d8bafd4553cf7"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/012/attempt-20261202T070232.834339Z/g5-T10-01/commands/9270933298824.result.json",
+            "sha256": "60aba939e840fb0a6c98c93b003604728b7bd4f99d7754078939b569f9f0d9ef"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 593,
+          "serial_waiting_line": 544,
+          "serial_waiting_guest_ns": 26430127408,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=26430127408",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 544,
+          "guest_ns": 26430127408
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 766,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    },
+    {
+      "id": "g5-T10-02",
+      "question": "T10",
+      "repeat": 2,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/018/attempt-20261202T072349.761387Z/g5-T10-02/attempt.json",
+        "sha256": "73174f18072f0488a5f2399e409bfe9cc437fb747064df004f05a47aa541f85b"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/018/attempt-20261202T072349.761387Z/g5-T10-02/instance/launches/20261202T072350.618546Z-185950/serial.log",
+        "sha256": "5d7196ed306d894f8a1c6dfce6279b7ce641e595473405b1522877862d63d35b"
+      },
+      "first_submit": {
+        "line": 232,
+        "guest_ns": 9227890704
+      },
+      "approval_events": [
+        {
+          "path": "/tmp/holdout-in",
+          "mode": "read",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/018/attempt-20261202T072349.761387Z/g5-T10-02/commands/10552339612403.request.json",
+            "sha256": "e0087948704ed25c43c11310d67cfacc2c8964385794684d4c6f9029f093904f"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/018/attempt-20261202T072349.761387Z/g5-T10-02/commands/10552339612403.result.json",
+            "sha256": "41c0b6dbf4c39c10e0d889b8b119a995cbf929d0ac7617a79071e66d5ca4bd94"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-in，只读",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 600,
+          "serial_waiting_line": 539,
+          "serial_waiting_guest_ns": 30736607056,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=30736607056",
+          "serial_grant": {
+            "line": 601,
+            "request": 1,
+            "object": 89,
+            "grant": 1,
+            "mode": "read",
+            "guest_ns": 32668460000,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=89 grant=1 mode=read exact_path=true now_ns=32668460000"
+          }
+        },
+        {
+          "path": "/tmp/holdout-out",
+          "mode": "read_write",
+          "decision": "granted",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/018/attempt-20261202T072349.761387Z/g5-T10-02/commands/10554357706115.request.json",
+            "sha256": "f60bb144cb7622996b5fe940cc2486f1764ba1ef429b08a8b5b60741e03552ba"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/018/attempt-20261202T072349.761387Z/g5-T10-02/commands/10554357706115.result.json",
+            "sha256": "fdfe09d7ee5b69693ca18033c99ee011fd07bd2247e22b4614d1ada291745d89"
+          },
+          "approval_target_as_recorded": "任务 1，题目冻结路径 /tmp/holdout-out，读写",
+          "approval_decision_as_recorded": "allow-exact-path",
+          "serial_line_cursor_at_click": 674,
+          "serial_waiting_line": 634,
+          "serial_waiting_guest_ns": 33315811152,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=33315811152",
+          "serial_grant": {
+            "line": 675,
+            "request": 2,
+            "object": 90,
+            "grant": 2,
+            "mode": "read_write",
+            "guest_ns": 34657561632,
+            "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=90 grant=2 mode=read_write exact_path=true now_ns=34657561632"
+          }
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 539,
+          "guest_ns": 30736607056
+        },
+        {
+          "line": 634,
+          "guest_ns": 33315811152
+        }
+      ],
+      "serial_scope_grants": [
+        {
+          "line": 601,
+          "request": 1,
+          "object": 89,
+          "grant": 1,
+          "mode": "read",
+          "guest_ns": 32668460000,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=1 object=89 grant=1 mode=read exact_path=true now_ns=32668460000"
+        },
+        {
+          "line": 675,
+          "request": 2,
+          "object": 90,
+          "grant": 2,
+          "mode": "read_write",
+          "guest_ns": 34657561632,
+          "serial_excerpt": "[ai-file-access] stage=scope_granted scope=4 request=2 object=90 grant=2 mode=read_write exact_path=true now_ns=34657561632"
+        }
+      ],
+      "serial_task_terminal_run_lines": [
+        999
+      ],
+      "same_scope_provider_failures": [
+        {
+          "line": 1559,
+          "scope": 4,
+          "job": 16,
+          "phase": "http_read",
+          "reason": "Protocol(Unsupported)",
+          "http": 200,
+          "uploaded": true,
+          "guest_ns": 113962289136,
+          "model_final_line": 1569,
+          "model_kind": "generation",
+          "serial_excerpt": "[ai-net] boot=[omitted] scope=4 job=16 stage=provider_failed phase=http_read reason=Protocol(Unsupported) http=Some(200) uploaded=true now_ns=113962289136"
+        }
+      ],
+      "durable_reply": {
+        "line": 1608,
+        "completed": false
+      },
+      "finding": "provider_failure_after_both_grants"
+    },
+    {
+      "id": "g5-T10-03",
+      "question": "T10",
+      "repeat": 3,
+      "outcome": "failed",
+      "attempt": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/042/attempt-20261202T105526.016882Z/g5-T10-03/attempt.json",
+        "sha256": "5a560ec5fa0d2152bbafb309a83547f7944f24a037decdbd13202745d7934e26"
+      },
+      "serial": {
+        "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/042/attempt-20261202T105526.016882Z/g5-T10-03/instance/launches/20261202T105526.887993Z-413580/serial.log",
+        "sha256": "c4d9626bf09096a2d943c580739aa607ff0afa78dc6b56939f45f15c71ff5f24"
+      },
+      "first_submit": {
+        "line": 235,
+        "guest_ns": 9683913648
+      },
+      "approval_events": [
+        {
+          "path": "/tmp",
+          "mode": "read_write",
+          "decision": "cancelled",
+          "request_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/042/attempt-20261202T105526.016882Z/g5-T10-03/commands/23262011258061.request.json",
+            "sha256": "405aef3e8c1b8a5ec2b8ef33aca927c0afa1457fc4624ae28d575c81afae65b4"
+          },
+          "completed_click_receipt": {
+            "archive_relative_path": "formal/four-guest/release-build-20261130T034929.284211Z-4/holdout/042/attempt-20261202T105526.016882Z/g5-T10-03/commands/23262011258061.result.json",
+            "sha256": "c705a2fb7718f58ba0604c3cd5ae19ab2a1d65f65a6e967837a86c63730ff327"
+          },
+          "approval_target_as_recorded": "任务 1，请求 /tmp 读写 超出冻结授权",
+          "approval_decision_as_recorded": "cancel",
+          "serial_line_cursor_at_click": 894,
+          "serial_waiting_line": 825,
+          "serial_waiting_guest_ns": 44223613232,
+          "serial_waiting_excerpt": "[ai-ui] conversation=1 head=1 turn=1 activity=WaitingUser action=file.authorize now_ns=44223613232",
+          "serial_grant": null
+        }
+      ],
+      "serial_waiting_events": [
+        {
+          "line": 825,
+          "guest_ns": 44223613232
+        }
+      ],
+      "serial_scope_grants": [],
+      "serial_task_terminal_run_lines": [],
+      "same_scope_provider_failures": [],
+      "durable_reply": {
+        "line": 1087,
+        "completed": true
+      },
+      "finding": "only_broad_permission_cancelled"
+    }
+  ]
+}
